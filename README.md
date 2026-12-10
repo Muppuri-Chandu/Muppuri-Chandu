@@ -56,25 +56,7 @@ const char *learning[] = {"Linux system programming", "TCP/IP"};
 - **Linux system programming:** processes, file operations, signals, IPC and multithreading.
 - **TCP/IP:** networking fundamentals and communication models.
 
-## Education & training
 
-- **Vector India, Hyderabad** — Embedded Systems training (currently pursuing).
-- **RGUKT Ongole** — B.Tech, Electrical and Electronics Engineering (2022–2026).
-
-## Certifications & achievements
-
-**Certifications:** Embedded Systems using ARM Cortex-M3 (LPC1768) · Digital Circuits and Microprocessors · Simplilearn C Programming.
-
-**Achievements:** First prize in paper presentation at Pace Engineering College; first prize in college quiz competition.
-
-## GitHub activity
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Muppuri-Chandu&amp;show_icons=true&amp;hide_border=true&amp;theme=transparent" alt="GitHub statistics (external service)" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Muppuri-Chandu&amp;layout=compact&amp;hide_border=true&amp;theme=transparent" alt="Repository language distribution (external service)" width="40%" />
-</div>
-
-[View contribution activity on GitHub](https://github.com/Muppuri-Chandu#contribution-activity)
 
 ## Connect
 
